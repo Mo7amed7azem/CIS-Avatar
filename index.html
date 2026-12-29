@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CIS Generation XI Avatar</title><link rel="stylesheet" href="css/style.css"></head><body>
+<header><b>CIS</b><span>Generation XI</span></header>
+<main><section id="drop"><canvas id="view" width="894" height="1120" aria-label="Avatar preview"></canvas></section>
+<aside><h1>Welcome to the family</h1><p>You're officially one of us.</p>
+<button id="pick" class="primary">Upload photo</button><input id="file" type="file" hidden accept="image/*,.heic,.heif,.avif">
+<p id="msg" role="status">Choose a photo or drop it on the preview.</p>
+<fieldset id="tools" disabled><label>Zoom<input id="zoom" type="range" min="1" max="5" step=".01" value="1"></label><label>Rotation<input id="rot" type="range" min="-180" max="180" value="0"></label>
+<button id="flip">Flip horizontal</button><button id="reset">Reset</button><button id="remove">Remove</button></fieldset>
+<button id="save" class="primary" disabled>Download final avatar</button></aside></main>
+<script src="https://cdn.jsdelivr.net/npm/heic-to@1.1.14/dist/iife/heic-to.js"></script>
+<script src="js/template-data.js"></script><script src="js/image-handler.js"></script><script src="js/photo-editor.js"></script><script src="js/exporter.js"></script><script src="js/app.js"></script></body></html>
