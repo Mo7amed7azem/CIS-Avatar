@@ -1,8 +1,8 @@
 from PIL import Image,ImageDraw,ImageFilter,ImageChops
-import base64,shutil
-S='/mnt/user-data/uploads/1000251427.jpg';shutil.copy(S,'assets/template.jpg')
+import base64
+S='assets/template.jpg'
 im=Image.open(S).convert('RGBA');k=4
-m=Image.new('L',(im.width*k,im.height*k),255);d=ImageDraw.Draw(m)
+m=Image.new('L',(894*k,1120*k),255);d=ImageDraw.Draw(m)
 d.rounded_rectangle([int(223.5*k),int(336.5*k),int(672.5*k),int(785.5*k)],14*k,fill=0)
 P=[(558,855),(564,857),(580,928),(590,915),(608,882),(638,852),(678,828),(722,815),(775,812),(822,818),(862,838),(890,872),(880,790),(887,790),(915,885),(926,945),(918,1000),(895,1060),(620,1060),(582,1025),(570,975)]
 d.polygon([((x/2+190)*k,(y/2+310)*k) for x,y in P],fill=255)
